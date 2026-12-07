@@ -1,9 +1,8 @@
 USGLoc: Uncertainty-Aware Semantic Visual Localization from 3D Gaussian Splatting
 ===
 
-**IEEE Robotics and Automation Letters (under review)**
 
-[Paper (coming soon)]() | [Video](media/USGLoc_video.mp4)
+[Arxiv] (https://arxiv.org/abs/2612.01170) | [Paper (coming soon)]() | [Video](media/USGLoc_video.mp4)
 
 ![teaser](media/teaser.png)
 
